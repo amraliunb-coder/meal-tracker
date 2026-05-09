@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout & Meal Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏆 PEAK PHYSIQUE PROTOCOL</h1>
+            <p class="subtitle">22 Days to Peak | May 10 - June 1, 2026</p>
+            <p class="subtitle" style="margin-top: 8px; font-size: 0.95em;">Target: 2,050 cal | 4-5L water | 4 AM sleep</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="workout-day">Today's Workout:</label>
+                <select id="workout-day" class="workout-select">
+                    <option value="">-- Select Training Day --</option>
+                    <option value="chest">Day 1: Chest & Triceps</option>
+                    <option value="back">Day 2: Back & Biceps</option>
+                    <option value="shoulders">Day 3: Shoulders, Calves & Abs</option>
+                    <option value="rest">Day 4: REST DAY</option>
+                    <option value="legs">Day 5: Legs</option>
+                    <option value="back2">Day 6: Back & Biceps (Repeat)</option>
+                    <option value="rest2">Day 7: REST DAY</option>
+                </select>
+            </div>
+
+            <div id="protocol-display" class="protocol-display hidden">
+                <div class="protocol-section">
+                    <h2>🏋️ Workout Protocol</h2>
+                    <div id="workout-protocol" class="protocol-content"></div>
+                </div>
+
+                <div class="protocol-section">
+                    <h2>🍽️ Diet Plan</h2>
+                    <div id="diet-plan" class="protocol-content"></div>
+                </div>
+
+                <div class="protocol-section">
+                    <h2>💊 Supplements</h2>
+                    <div id="supplements" class="protocol-content"></div>
+                </div>
+
+                <div class="protocol-section">
+                    <h2>🧂 Salt & Hydration</h2>
+                    <div id="salt-intake" class="protocol-content"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Track your progress. Stay consistent. 💯</p>
+        </footer>
+    </div>
+
+    <script src="protocols.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

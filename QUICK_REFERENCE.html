@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peak Physique Protocol - Quick Reference</title>
+    <style>
+        @media print {
+            body { margin: 0; }
+            .no-print { display: none; }
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            margin: -20px -20px 20px -20px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        h2 {
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 5px;
+            margin-top: 25px;
+            font-size: 1.3em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.9em;
+        }
+
+        th {
+            background: #667eea;
+            color: white;
+            padding: 10px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 8px 10px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .section {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .warning {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        ul {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            margin: 5px 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .card {
+            background: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+        }
+
+        .card h3 {
+            color: #764ba2;
+            margin-top: 0;
+            font-size: 1.1em;
+        }
+
+        .split-day {
+            background: white;
+            border: 2px solid #667eea;
+            padding: 8px;
+            margin: 5px 0;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85em;
+        }
+
+        .print-button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 8px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            font-weight: 600;
+        }
+
+        .print-button:hover {
+            background: #764ba2;
+        }
+
+        @media print {
+            h1 { margin: 0; page-break-after: avoid; }
+            h2 { page-break-after: avoid; }
+            .section { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <h1>🎯 PEAK PHYSIQUE PROTOCOL<br>Quick Reference Card</h1>
+
+    <button class="print-button no-print" onclick="window.print()">🖨️ Print to PDF</button>
+
+    <div class="section">
+        <h2>Daily Constants (EVERY DAY)</h2>
+        <ul>
+            <li><strong>Calories:</strong> <span class="highlight">2,050 STRICT</span></li>
+            <li><strong>Water:</strong> 4-5L + electrolytes</li>
+            <li><strong>Sleep:</strong> In bed by 4 AM</li>
+            <li><strong>HR Check:</strong> Daily resting HR &lt; 110 bpm</li>
+            <li><strong>BP Check:</strong> Every 3 days</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Meal Structure by Day Type</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>🔥 HIGH-VOLUME Days</h3>
+                <p><small>(Back/Legs - Days 2, 5, 6)</small></p>
+                <ul>
+                    <li><strong>MEAL 1:</strong> 80g pasta + 200g protein + 400mg Chromium</li>
+                    <li><strong>POST-WO:</strong> 2 scoops ISO100 + 1.5 scoops Cream of Rice</li>
+                    <li><strong>LAST:</strong> Egg whites + salad + ACV</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>💪 MODERATE Days</h3>
+                <p><small>(Chest/Shoulders - Days 1, 3)</small></p>
+                <ul>
+                    <li><strong>MEAL 1:</strong> Zero-carb protein + veggies + MCT</li>
+                    <li><strong>POST-WO:</strong> 2 scoops ISO100 + 1.5 scoops Cream of Rice</li>
+                    <li><strong>LAST:</strong> Egg whites + salad + ACV</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>🛌 REST Days</h3>
+                <p><small>(Days 4, 7)</small></p>
+                <ul>
+                    <li><strong>ALL MEALS:</strong> Zero-carb only</li>
+                    <li><strong>NO POST-WO SHAKE</strong></li>
+                    <li><strong>Cardio:</strong> 30 min light only</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>⚡ LEG DAY SPECIAL</h3>
+                <p><small>(Day 5)</small></p>
+                <ul>
+                    <li><strong>PRE-WO:</strong> 40g carbs before training</li>
+                    <li>Then follow High-Volume protocol</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Supplement Timing Cheat Sheet</h2>
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Training Days</th>
+                <th>Rest Days</th>
+            </tr>
+            <tr>
+                <td><strong>Meal 1</strong></td>
+                <td>Digestive Enzymes + Chromium (pasta days)</td>
+                <td>Digestive Enzymes</td>
+            </tr>
+            <tr>
+                <td><strong>During Training</strong></td>
+                <td>2.5 scoops Max Muscle + 10g Creatine (1.5L water + salt)</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td><strong>Post-Workout</strong></td>
+                <td>2 scoops ISO100 + Cream of Rice</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td><strong>Daily</strong></td>
+                <td>Taurine 10g + Vitamin C 2g</td>
+                <td>Taurine 10g + Vitamin C 2g</td>
+            </tr>
+            <tr>
+                <td><strong>Before Bed</strong></td>
+                <td>Magnesium Glycinate 400mg</td>
+                <td>Magnesium Glycinate 400mg</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Training Rest Periods</h2>
+        <ul>
+            <li><strong>Chest/Shoulders:</strong> 60 seconds</li>
+            <li><strong>Back/Legs:</strong> 75-90 seconds</li>
+            <li><strong>FST-7 Leg Press:</strong> 30-45 seconds</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Cardio by Week</h2>
+        <table>
+            <tr>
+                <th>Dates</th>
+                <th>Duration</th>
+                <th>Phase</th>
+            </tr>
+            <tr>
+                <td>May 10-18</td>
+                <td>30-45 min</td>
+                <td>Baseline</td>
+            </tr>
+            <tr>
+                <td>May 19-25</td>
+                <td>45-60 min</td>
+                <td>PEAK (highest Clen)</td>
+            </tr>
+            <tr>
+                <td>May 26-June 1</td>
+                <td>30 min</td>
+                <td>Taper/preserve</td>
+            </tr>
+        </table>
+        <p><em>Type: Fasted steady-state every training day</em></p>
+    </div>
+
+    <div class="section">
+        <h2>Clenbuterol Dosage</h2>
+        <table>
+            <tr>
+                <th>Dates</th>
+                <th>Dosage</th>
+            </tr>
+            <tr>
+                <td>May 15-21</td>
+                <td>20-40mcg</td>
+            </tr>
+            <tr>
+                <td>May 22-28</td>
+                <td>60-80mcg</td>
+            </tr>
+            <tr>
+                <td>May 29-June 1</td>
+                <td>40mcg</td>
+            </tr>
+        </table>
+        <div class="warning">
+            ⚠️ Morning intake. Monitor tolerance. Reduce if tremors severe.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Volume Taper</h2>
+        <table>
+            <tr>
+                <th>Dates</th>
+                <th>Protocol</th>
+            </tr>
+            <tr>
+                <td>May 10-25</td>
+                <td>FULL VOLUME (all sets as written)</td>
+            </tr>
+            <tr>
+                <td>May 26-June 1</td>
+                <td>3 sets per exercise (5 sets for leg press)</td>
+            </tr>
+        </table>
+        <p><em>Maintain same weight/intensity.</em></p>
+    </div>
+
+    <div class="section">
+        <h2>Peak Week Water/Sodium (May 26 - June 1)</h2>
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Water</th>
+                <th>Sodium</th>
+            </tr>
+            <tr>
+                <td>May 26-28</td>
+                <td>4L</td>
+                <td>Normal</td>
+            </tr>
+            <tr>
+                <td>May 29</td>
+                <td>5L</td>
+                <td><strong>DOUBLE</strong></td>
+            </tr>
+            <tr>
+                <td>May 30</td>
+                <td>2L</td>
+                <td><strong>ZERO</strong></td>
+            </tr>
+            <tr>
+                <td>May 31</td>
+                <td>500ml</td>
+                <td><strong>ZERO</strong></td>
+            </tr>
+            <tr>
+                <td>June 1</td>
+                <td>250ml</td>
+                <td><strong>ZERO</strong></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Training Split Quick Reference</h2>
+        <div class="split-day">Day 1: Chest & Triceps     → Pasta = NO  | Rest = 60s</div>
+        <div class="split-day">Day 2: Back & Biceps       → Pasta = YES | Rest = 75-90s</div>
+        <div class="split-day">Day 3: Shoulders/Calves    → Pasta = NO  | Rest = 60s</div>
+        <div class="split-day">Day 4: REST (30 min cardio, zero carb)</div>
+        <div class="split-day">Day 5: LEGS                → Pasta = YES | Rest = 75-90s | PRE-WO: 40g carbs</div>
+        <div class="split-day">Day 6: Back & Biceps       → Pasta = YES | Rest = 75-90s</div>
+        <div class="split-day">Day 7: REST (30 min cardio, zero carb)</div>
+        <div class="success" style="margin-top: 10px;">
+            <strong>REPEAT CYCLE</strong>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Emergency Protocols</h2>
+        <div class="warning">
+            <ul style="margin: 0;">
+                <li>🚨 <strong>If HR &gt; 110 bpm:</strong> Reduce Clen immediately</li>
+                <li>🚨 <strong>If severe tremors:</strong> Drop Clen dose</li>
+                <li>🚨 <strong>If severe fatigue:</strong> Add 100-150 clean carb calories on training days</li>
+                <li>🚨 <strong>If cramping:</strong> Extra magnesium + electrolytes + check hydration</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>The Non-Negotiables</h2>
+        <ul>
+            <li>❌ No variable snacks</li>
+            <li>❌ No alcohol</li>
+            <li>❌ No carbs outside prescribed meals</li>
+            <li>❌ No skipped cardio</li>
+            <li>❌ No sleep deviation from 4 AM</li>
+        </ul>
+    </div>
+
+    <div class="success" style="text-align: center; font-size: 1.2em; margin-top: 30px;">
+        <strong>Print this card and keep it visible.</strong>
+    </div>
+
+    <button class="print-button no-print" onclick="window.print()">🖨️ Print to PDF</button>
+</body>
+</html>
